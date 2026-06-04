@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FuturoVerde — Energías Renovables</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#inicio" class="logo">
+        <span class="logo-icon">⟁</span>
+        <span class="logo-text">FuturoVerde</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="nav-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#tecnologias">Tecnologías</a>
+        <a href="#impacto">Impacto</a>
+        <a href="#recursos">Recursos</a>
+        <a href="#contacto" class="nav-cta">Únete</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <img
+        src="https://images.unsplash.com/photo-1466611653911-95081537e5b7?w=1600&auto=format&fit=crop&q=80"
+        alt="Campo de paneles solares al atardecer"
+        class="hero-img"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Tecnologías limpias del futuro</p>
+      <h1 class="hero-title">
+        La energía<br /><em>que el planeta</em><br />necesita
+      </h1>
+      <p class="hero-sub">
+        Descubre cómo las energías renovables están transformando nuestra
+        forma de vivir, producir y cuidar la Tierra.
+      </p>
+      <div class="hero-btns">
+        <a href="#tecnologias" class="btn btn-primary">Explorar</a>
+        <a href="#impacto" class="btn btn-ghost">Ver impacto →</a>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num">30%</span><span class="stat-label">energía global renovable 2024</span></div>
+      <div class="stat"><span class="stat-num">3.4M</span><span class="stat-label">empleos en solar</span></div>
+      <div class="stat"><span class="stat-num">-70%</span><span class="stat-label">costo de paneles solares</span></div>
+    </div>
+  </section>
+
+  <!-- ===== TECNOLOGÍAS ===== -->
+  <section class="section tecnologias" id="tecnologias">
+    <div class="container">
+      <div class="section-header">
+        <p class="label">Fuentes de energía</p>
+        <h2>Tecnologías renovables</h2>
+        <p class="section-desc">Las principales fuentes de energía limpia que están redefiniendo la producción global de electricidad.</p>
+      </div>
+
+      <div class="cards-grid">
+
+        <article class="card card--solar">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&auto=format&fit=crop&q=80"
+              alt="Paneles solares fotovoltaicos"
+            />
+            <span class="card-badge">☀️ Solar</span>
+          </div>
+          <div class="card-body">
+            <h3>Energía Solar</h3>
+            <p>Los paneles fotovoltaicos convierten la luz solar en electricidad. Con costos que han caído un 89% en una década, la solar es hoy la fuente de energía más barata de la historia.</p>
+            <ul class="card-facts">
+              <li>🏆 Fuente más barata del mundo</li>
+              <li>📈 +270 GW instalados en 2023</li>
+              <li>🏠 Aplicable en hogares y ciudades</li>
+            </ul>
+            <a href="https://www.irena.org/Solar" target="_blank" rel="noopener" class="card-link">Leer más →</a>
+          </div>
+        </article>
+
+        <article class="card card--wind">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1548337138-e87d889cc369?w=800&auto=format&fit=crop&q=80"
+              alt="Aerogeneradores eólicos"
+            />
+            <span class="card-badge">💨 Eólica</span>
+          </div>
+          <div class="card-body">
+            <h3>Energía Eólica</h3>
+            <p>Las turbinas de viento generan electricidad aprovechando la fuerza del aire. La energía eólica offshore está abriendo enormes posibilidades en costas y océanos.</p>
+            <ul class="card-facts">
+              <li>🌊 Offshore: sin límites de espacio</li>
+              <li>⚡ Turbinas de hasta 15 MW</li>
+              <li>🌍 Presente en más de 100 países</li>
+            </ul>
+            <a href="https://www.irena.org/wind" target="_blank" rel="noopener" class="card-link">Leer más →</a>
+          </div>
+        </article>
+
+        <article class="card card--hydro">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800&auto=format&fit=crop&q=80"
+              alt="Tecnología energía limpia"
+            />
+            <span class="card-badge">⚡ Hidrógeno</span>
+          </div>
+          <div class="card-body">
+            <h3>Hidrógeno Verde</h3>
+            <p>El hidrógeno producido con energía renovable es el combustible del futuro para industria pesada, aviación y transporte de largo alcance donde la electricidad no llega.</p>
+            <ul class="card-facts">
+              <li>🚂 Ideal para transporte pesado</li>
+              <li>🏭 Descarboniza la industria</li>
+              <li>📦 Alta densidad energética</li>
+            </ul>
+            <a href="https://www.irena.org/hydrogen" target="_blank" rel="noopener" class="card-link">Leer más →</a>
+          </div>
+        </article>
+
+        <article class="card card--geo">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1532601224476-15c79f2f7a51?w=800&auto=format&fit=crop&q=80"
+              alt="Energía geotérmica y sostenible"
+            />
+            <span class="card-badge">🌿 Geotérmica</span>
+          </div>
+          <div class="card-body">
+            <h3>Energía Geotérmica</h3>
+            <p>El calor interno de la Tierra ofrece generación continua 24/7 sin depender del sol ni del viento. Islandia cubre el 65% de su energía primaria con esta tecnología.</p>
+            <ul class="card-facts">
+              <li>🕐 Generación continua, 24/7</li>
+              <li>🌋 Abundante en zonas volcánicas</li>
+              <li>❄️ Sirve para calefacción también</li>
+            </ul>
+            <a href="https://www.irena.org/geothermal" target="_blank" rel="noopener" class="card-link">Leer más →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== IMPACTO ===== -->
+  <section class="section impacto" id="impacto">
+    <div class="impacto-bg">
+      <img
+        src="https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?w=1400&auto=format&fit=crop&q=80"
+        alt="Bosque verde sostenible"
+      />
+      <div class="impacto-overlay"></div>
+    </div>
+    <div class="container impacto-content">
+      <p class="label label--light">Por qué importa</p>
+      <h2 class="impacto-title">El impacto real del cambio energético</h2>
+      <div class="impacto-grid">
+        <div class="impacto-item">
+          <div class="impacto-icon">🌡️</div>
+          <h4>Clima</h4>
+          <p>Las renovables son la herramienta más efectiva para reducir emisiones de CO₂ y mantener el calentamiento por debajo de 1.5°C.</p>
+        </div>
+        <div class="impacto-item">
+          <div class="impacto-icon">💼</div>
+          <h4>Empleos</h4>
+          <p>El sector de energías limpias generó más de 13.7 millones de empleos directos en 2022, superando a los combustibles fósiles.</p>
+        </div>
+        <div class="impacto-item">
+          <div class="impacto-icon">💡</div>
+          <h4>Acceso</h4>
+          <p>Los sistemas solares off-grid llevan electricidad a 420 millones de personas sin acceso a la red eléctrica convencional.</p>
+        </div>
+        <div class="impacto-item">
+          <div class="impacto-icon">🔋</div>
+          <h4>Almacenamiento</h4>
+          <p>Las baterías de litio y nuevas tecnologías permiten guardar energía renovable y usarla cuando el sol no brilla ni sopla el viento.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== RECURSOS ===== -->
+  <section class="section recursos" id="recursos">
+    <div class="container">
+      <div class="section-header">
+        <p class="label">Para aprender más</p>
+        <h2>Recursos y enlaces</h2>
+      </div>
+      <div class="recursos-grid">
+        <a href="https://www.irena.org" target="_blank" rel="noopener" class="recurso-card">
+          <span class="recurso-icon">🌍</span>
+          <div>
+            <h4>IRENA</h4>
+            <p>Agencia Internacional de Energías Renovables — datos, informes y estadísticas globales.</p>
+          </div>
+          <span class="recurso-arrow">↗</span>
+        </a>
+        <a href="https://www.iea.org/renewables" target="_blank" rel="noopener" class="recurso-card">
+          <span class="recurso-icon">📊</span>
+          <div>
+            <h4>IEA Renewables</h4>
+            <p>Análisis y perspectivas de la Agencia Internacional de Energía sobre mercados renovables.</p>
+          </div>
+          <span class="recurso-arrow">↗</span>
+        </a>
+        <a href="https://www.nrel.gov" target="_blank" rel="noopener" class="recurso-card">
+          <span class="recurso-icon">🔬</span>
+          <div>
+            <h4>NREL</h4>
+            <p>Laboratorio Nacional de Energías Renovables de EE.UU. — investigación de vanguardia.</p>
+          </div>
+          <span class="recurso-arrow">↗</span>
+        </a>
+        <a href="https://ember-climate.org" target="_blank" rel="noopener" class="recurso-card">
+          <span class="recurso-icon">🔥</span>
+          <div>
+            <h4>Ember Climate</h4>
+            <p>Datos en tiempo real sobre la transición energética global y generación eléctrica.</p>
+          </div>
+          <span class="recurso-arrow">↗</span>
+        </a>
+        <a href="https://www.ren21.net" target="_blank" rel="noopener" class="recurso-card">
+          <span class="recurso-icon">📰</span>
+          <div>
+            <h4>REN21</h4>
+            <p>Red de políticas en energías renovables — informe anual del estado global del sector.</p>
+          </div>
+          <span class="recurso-arrow">↗</span>
+        </a>
+        <a href="https://cleanenergy.org" target="_blank" rel="noopener" class="recurso-card">
+          <span class="recurso-icon">⚡</span>
+          <div>
+            <h4>Clean Energy States Alliance</h4>
+            <p>Políticas y mejores prácticas para acelerar la adopción de energías limpias.</p>
+          </div>
+          <span class="recurso-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO CTA ===== -->
+  <section class="cta-section" id="contacto">
+    <div class="container cta-inner">
+      <h2>¿Listo para ser parte del cambio?</h2>
+      <p>Únete a la comunidad global que está construyendo un futuro energético limpio, justo y sostenible.</p>
+      <div class="cta-form">
+        <input type="email" placeholder="tucorreo@ejemplo.com" class="cta-input" />
+        <button class="btn btn-primary" type="button">Suscribirme</button>
+      </div>
+      <p class="cta-note">Sin spam. Solo noticias sobre energías renovables.</p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-icon">⟁</span>
+        <span class="logo-text">FuturoVerde</span>
+        <p>Un proyecto educativo sobre tecnologías limpias del futuro.</p>
+      </div>
+      <div class="footer-links">
+        <h5>Secciones</h5>
+        <a href="#inicio">Inicio</a>
+        <a href="#tecnologias">Tecnologías</a>
+        <a href="#impacto">Impacto</a>
+        <a href="#recursos">Recursos</a>
+      </div>
+      <div class="footer-links">
+        <h5>Fuentes</h5>
+        <a href="https://www.irena.org" target="_blank" rel="noopener">IRENA</a>
+        <a href="https://www.iea.org" target="_blank" rel="noopener">IEA</a>
+        <a href="https://www.nrel.gov" target="_blank" rel="noopener">NREL</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 FuturoVerde · Imágenes: <a href="https://unsplash.com" target="_blank" rel="noopener">Unsplash</a> (licencia libre) · Hecho con 💚 para el planeta</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
